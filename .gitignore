@@ -1,0 +1,4 @@
+node_modules/
+demos/*/dist/
+.DS_Store
+*.local
